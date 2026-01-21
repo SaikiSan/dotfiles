@@ -1,0 +1,1455 @@
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+debug: Setting language to
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 95x33
+debug: Resizing to 315x60
+debug: Resizing to 95x33
+debug: Setting language to
+debug: Resizing to 95x30
+debug: Resizing to 95x28
+debug: Setting language to
+debug: Resizing to 95x30
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 95x33
+debug: Resizing to 315x60
+debug: Resizing to 95x33
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Resizing to 95x31
+debug: Setting language to
+debug: Setting language to
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 95x31
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 95x31
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 95x31
+info: Destroying
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+info: Destroying
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 95x31
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+info: Destroying
+debug: Setting language to
+debug: Setting language to
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 95x31
+debug: Setting language to
+debug: Setting language to
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 95x31
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 95x31
+info: Destroying
+debug: Resizing to 315x57
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 315x57
+info: Destroying
+debug: Resizing to 95x31
+debug: Resizing to 315x57
+debug: Resizing to 95x31
+debug: Setting language to
+debug: Resizing to 95x28
+debug: Setting language to
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+debug: Resizing to 95x28
+info: Host key verified
+debug: Setting language to
+debug: Opening shell
+debug: Shell open
+debug: Opening shell
+debug: Resizing to 45x28
+debug: Shell open
+debug: Resizing to 45x28
+debug: Resizing to 315x57
+debug: Resizing to 155x54
+debug: Resizing to 155x54
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+debug: Closing shell
+info: Destroying
+info: Destroying
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 315x57
+debug: Setting language to
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 315x57
+info: Destroying
+debug: Setting language to
+debug: Resizing to 315x54
+debug: Setting language to
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 315x57
+info: Destroying
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Setting language to
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 315x54
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 95x31
+debug: Resizing to 315x55
+debug: Setting language to
+debug: Resizing to 292x55
+debug: Resizing to 315x55
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 95x31
+debug: Resizing to 315x55
+debug: Setting language to
+debug: Resizing to 292x55
+debug: Resizing to 315x55
+debug: Setting language to
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 315x53
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+debug: Setting language to
+debug: Setting language to
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 95x31
+debug: Resizing to 315x57
+debug: Resizing to 95x31
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 95x31
+debug: Setting language to
+debug: Setting language to
+debug: Resizing to 98x31
+debug: Resizing to 113x31
+debug: Resizing to 125x31
+debug: Resizing to 141x31
+debug: Resizing to 152x31
+debug: Resizing to 154x31
+debug: Resizing to 157x31
+debug: Resizing to 157x33
+debug: Resizing to 157x36
+debug: Resizing to 157x37
+debug: Resizing to 157x39
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 157x36
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Resizing to 146x39
+debug: Resizing to 157x39
+info: Destroying
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 157x39
+info: Destroying
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+debug: Setting language to
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+debug: Resizing to 146x39
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 157x39
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+debug: Resizing to 157x36
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 157x39
+debug: Setting language to
+debug: Setting language to
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 157x39
+info: Destroying
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+debug: Setting language to
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+debug: Setting language to
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 157x36
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 157x39
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 157x39
+debug: Setting language to
+debug: Resizing to 157x36
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 157x39
+debug: Setting language to
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 157x36
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:zT9tQ9Chisbj8lQYAOe/voayAxlN0xP76ZAhlQv22zg 
+debug: Resizing to 157x36
+info: Host key verified
+debug: Setting language to
+debug: Opening shell
+debug: Shell open
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 157x36
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:zT9tQ9Chisbj8lQYAOe/voayAxlN0xP76ZAhlQv22zg 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 146x36
+info: Using saved password
+debug: Opening shell
+debug: Resizing to 146x39
+debug: Resizing to 157x39
+debug: Shell open
+info: Destroying
+debug: Resizing to 146x39
+debug: Resizing to 157x39
+debug: Resizing to 146x39
+debug: Resizing to 157x39
+info: Destroying
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Resizing to 315x57
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 315x57
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 315x57
+debug: Resizing to 157x39
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+debug: Resizing to 146x39
+info: CLI handler matched:
+debug: Resizing to 157x39
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 157x39
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 157x39
+info: Destroying
+debug: Resizing to 154x56
+debug: Resizing to 154x56
+debug: Resizing to 157x39
+debug: Resizing to 157x39
+debug: Resizing to 154x56
+debug: Resizing to 154x56
+info: Destroying
+debug: Resizing to 157x39
+debug: Resizing to 218x56
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 218x56
+info: Destroying
+debug: Resizing to 157x39
+debug: Resizing to 218x56
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 76x56
+debug: Resizing to 218x56
+debug: Resizing to 154x56
+debug: Resizing to 74x56
+debug: Resizing to 154x56
+debug: Resizing to 154x56
+debug: Resizing to 315x57
+debug: Resizing to 315x57
+debug: Resizing to 155x57
+debug: Resizing to 155x57
+info: Destroying
+debug: Resizing to 74x56
+debug: Resizing to 74x56
+debug: Resizing to 86x56
+debug: Resizing to 86x56
+debug: Resizing to 86x57
+debug: Resizing to 86x57
+debug: Resizing to 86x56
+debug: Resizing to 86x56
+debug: Resizing to 106x56
+debug: Resizing to 106x56
+debug: Resizing to 74x56
+debug: Resizing to 74x56
+debug: Resizing to 84x56
+debug: Resizing to 84x56
+debug: Resizing to 155x57
+debug: Resizing to 155x57
+debug: Resizing to 84x56
+debug: Resizing to 84x56
+debug: Resizing to 29x56
+debug: Resizing to 29x56
+debug: Resizing to 106x56
+debug: Resizing to 106x56
+debug: Resizing to 29x56
+debug: Resizing to 29x56
+debug: Resizing to 74x56
+debug: Resizing to 74x56
+debug: Resizing to 29x56
+debug: Resizing to 29x56
+debug: Resizing to 74x56
+debug: Resizing to 74x56
+debug: Resizing to 34x56
+debug: Resizing to 34x56
+info: Destroying
+debug: Resizing to 72x56
+debug: Resizing to 74x56
+debug: Resizing to 88x56
+debug: Resizing to 64x56
+debug: Resizing to 315x57
+debug: Resizing to 154x56
+debug: Resizing to 314x56
+debug: Resizing to 154x56
+debug: Resizing to 74x56
+debug: Resizing to 154x56
+debug: Resizing to 74x56
+debug: Resizing to 154x56
+debug: Resizing to 74x56
+debug: Resizing to 315x57
+debug: Resizing to 74x56
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 74x56
+debug: Resizing to 74x39
+debug: Resizing to 74x25
+debug: Resizing to 74x24
+debug: Resizing to 112x27
+debug: Resizing to 176x32
+debug: Resizing to 193x35
+debug: Resizing to 192x39
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 74x56
+debug: Resizing to 74x45
+debug: Resizing to 74x33
+debug: Resizing to 74x32
+debug: Resizing to 89x32
+debug: Resizing to 120x32
+debug: Resizing to 145x32
+debug: Resizing to 148x32
+debug: Resizing to 150x32
+debug: Resizing to 152x33
+debug: Resizing to 156x36
+debug: Resizing to 161x39
+debug: Resizing to 164x42
+debug: Resizing to 164x44
+debug: Resizing to 164x46
+debug: Resizing to 159x47
+debug: Resizing to 158x47
+debug: Resizing to 160x48
+debug: Resizing to 163x48
+debug: Resizing to 164x48
+debug: Resizing to 162x47
+debug: Resizing to 160x42
+debug: Resizing to 165x42
+debug: Resizing to 167x42
+info: Destroying
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 167x42
+debug: Resizing to 154x56
+debug: Resizing to 74x56
+debug: Resizing to 167x42
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 167x42
+debug: Setting language to
+debug: Setting language to
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 167x42
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 167x39
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+info: Destroying
+debug: Resizing to 167x41
+debug: Resizing to 81x41
+debug: Resizing to 81x41
+debug: Resizing to 155x57
+debug: Resizing to 315x54
+debug: Resizing to 155x57
+debug: Resizing to 315x55
+debug: Resizing to 115x57
+debug: Resizing to 235x55
+debug: Resizing to 115x57
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 167x39
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+debug: Resizing to 75x42
+debug: Resizing to 81x42
+debug: Resizing to 81x42
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+info: Using saved password
+debug: Resizing to 167x39
+debug: Opening shell
+debug: Shell open
+info: Destroying
+debug: Resizing to 165x42
+debug: Resizing to 167x42
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 167x39
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Resizing to 235x54
+debug: Resizing to 218x57
+debug: Resizing to 235x57
+debug: Opening shell
+debug: Shell open
+debug: Resizing to 235x54
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 235x54
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Opening shell
+debug: Resizing to 235x54
+debug: Shell open
+debug: Closing shell
+info: Destroying
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:zT9tQ9Chisbj8lQYAOe/voayAxlN0xP76ZAhlQv22zg 
+info: Host key verified
+debug: Resizing to 235x54
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Resizing to 235x55
+debug: Resizing to 235x55
+debug: Resizing to 235x54
+debug: Resizing to 235x54
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 235x54
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+debug: Resizing to 115x57
+debug: Resizing to 115x57
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+debug: Resizing to 115x57
+info: CLI handler matched:
+debug: Resizing to 115x57
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 235x57
+info: Destroying
+info: Destroying
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 235x57
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","r":true,"sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 235x57
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 175x41
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Resizing to 175x40
+debug: Resizing to 175x35
+debug: Resizing to 175x40
+debug: Resizing to 175x41
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+debug: Resizing to 162x41
+info: CLI handler matched:
+debug: Resizing to 175x41
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 175x41
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 194x26
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 114x26
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 114x23
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 114x23
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Resizing to 133x26
+debug: Resizing to 174x31
+debug: Resizing to 179x34
+debug: Resizing to 181x37
+debug: Resizing to 188x40
+debug: Resizing to 190x40
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+debug: Resizing to 176x43
+debug: Resizing to 190x43
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 114x26
+debug: Resizing to 120x26
+debug: Resizing to 125x26
+debug: Resizing to 129x26
+debug: Resizing to 140x26
+debug: Resizing to 142x26
+debug: Resizing to 142x28
+debug: Resizing to 142x30
+debug: Resizing to 142x31
+debug: Resizing to 142x34
+debug: Resizing to 142x37
+debug: Resizing to 142x38
+debug: Resizing to 145x38
+debug: Resizing to 151x39
+debug: Resizing to 156x40
+debug: Resizing to 157x41
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Checking for updates through fallback method.
+info: No updates
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 114x26
+debug: Resizing to 120x26
+debug: Resizing to 141x26
+debug: Resizing to 148x26
+debug: Resizing to 158x28
+debug: Resizing to 185x37
+debug: Resizing to 190x42
+debug: Resizing to 188x42
+debug: Resizing to 178x40
+debug: Resizing to 175x39
+debug: Resizing to 170x37
+debug: Resizing to 170x36
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 170x36
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 170x34
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Checking for updates through fallback method.
+info: No updates
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Checking for updates through fallback method.
+info: No updates
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Resizing to 154x56
+debug: Resizing to 154x56
+debug: Resizing to 170x36
+debug: Resizing to 170x36
+debug: Checking for updates through fallback method.
+info: No updates
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 114x26
+debug: Resizing to 130x29
+debug: Resizing to 169x34
+debug: Resizing to 176x39
+debug: Resizing to 163x39
+debug: Resizing to 176x39
+info: Destroying
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Checking for updates through fallback method.
+info: No updates
+debug: Checking for updates through fallback method.
+info: No updates
+debug: Resizing to 154x56
+debug: Resizing to 176x39
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+debug: Resizing to 154x56
+info: CLI handler matched:
+debug: Resizing to 74x56
+info: v
+debug: Setting language to
+debug: Resizing to 154x56
+debug: Resizing to 315x56
+debug: Resizing to 74x56
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 74x56
+debug: Setting language to
+debug: Resizing to 315x56
+debug: Resizing to 74x56
+debug: Resizing to 315x56
+debug: Resizing to 74x56
+debug: Resizing to 72x54
+debug: Resizing to 71x51
+debug: Resizing to 88x48
+debug: Resizing to 103x49
+debug: Resizing to 130x52
+debug: Resizing to 149x56
+debug: Resizing to 163x56
+debug: Resizing to 167x51
+debug: Resizing to 173x49
+debug: Resizing to 180x42
+debug: Resizing to 181x40
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 181x40
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 181x40
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 181x40
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 181x40
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 181x38
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 181x38
+info: Using saved password
+debug: Opening shell
+debug: Resizing to 168x40
+debug: Resizing to 181x40
+debug: Shell open
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Opening shell
+debug: Shell open
+debug: Resizing to 181x38
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 181x38
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+debug: Resizing to 168x40
+debug: Resizing to 181x40
+debug: Resizing to 181x38
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+debug: Checking for updates through fallback method.
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 181x38
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+debug: Resizing to 168x40
+debug: Resizing to 181x40
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 181x40
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Checking for updates through fallback method.
+info: No updates
+debug: Checking for updates through fallback method.
+info: No updates
+info: Destroying
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:zT9tQ9Chisbj8lQYAOe/voayAxlN0xP76ZAhlQv22zg 
+info: Host key verified
+debug: Resizing to 181x38
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 181x40
+debug: Resizing to 162x37
+debug: Resizing to 148x36
+debug: Resizing to 146x35
+debug: Resizing to 235x59
+debug: Resizing to 146x35
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+debug: Resizing to 146x35
+info: CLI handler matched:
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x35
+debug: Resizing to 235x56
+debug: Resizing to 235x57
+debug: Resizing to 235x56
+debug: Resizing to 146x35
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x35
+info: Destroying
+debug: Resizing to 136x35
+debug: Resizing to 146x35
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 146x35
+info: Destroying
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+debug: Resizing to 146x32
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x32
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Resizing to 136x35
+debug: Shell open
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x35
+info: Starting profile User default {"behaviorOnSessionEnd":"auto","color":"","disableDynamicTitle":false,"group":"","icon":"","id":"local:default","isBuiltin":true,"isTemplate":false,"name":"User default","options":{"args":["--login"],"command":"/usr/bin/zsh","cwd":null,"env":{},"height":null,"pauseAfterExit":false,"restoreFromPTYID":null,"runAsAdministrator":false,"width":null},"terminalColorScheme":null,"type":"local","weight":0}
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+debug: Resizing to 146x35
+info: CLI handler matched:
+debug: Resizing to 146x34
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x35
+debug: Resizing to 315x56
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 315x56
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+debug: Resizing to 315x56
+info: CLI handler matched:
+debug: Resizing to 146x35
+debug: Resizing to 158x35
+debug: Resizing to 168x37
+debug: Resizing to 170x38
+debug: Resizing to 170x37
+info: Destroying
+debug: Resizing to 157x37
+debug: Resizing to 170x37
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:zT9tQ9Chisbj8lQYAOe/voayAxlN0xP76ZAhlQv22zg 
+info: Host key verified
+debug: Resizing to 170x35
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Checking for updates through fallback method.
+info: No updates
+debug: Checking for updates through fallback method.
+info: No updates
+debug: Resizing to 154x56
+debug: Resizing to 154x54
+debug: Resizing to 170x37
+debug: Resizing to 170x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x32
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:zT9tQ9Chisbj8lQYAOe/voayAxlN0xP76ZAhlQv22zg 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+debug: Resizing to 136x35
+debug: Resizing to 146x35
+debug: Resizing to 154x56
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 235x56
+debug: Resizing to 235x57
+debug: Resizing to 235x56
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 235x56
+debug: Resizing to 235x57
+debug: Resizing to 235x56
+debug: Resizing to 235x57
+debug: Resizing to 235x56
+debug: Resizing to 235x57
+debug: Resizing to 235x56
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+debug: Resizing to 292x56
+info: CLI handler matched:
+debug: Resizing to 315x56
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 315x56
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 235x56
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 315x56
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 315x56
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 235x56
+debug: Resizing to 235x57
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 315x56
+debug: Resizing to 146x35
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 315x56
+debug: Resizing to 146x35
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 315x56
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x35
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"open":true,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"allow-file-access-from-files":true,"allowFileAccessFromFiles":true,"disable-http-cache":true,"disableHttpCache":true,"enable-transparent-visuals":true,"enableTransparentVisuals":true,"force_discrete_gpu":0,"info":true,"lang":"EN","max-active-webgl-contexts":9000,"maxActiveWebglContexts":9000,"ozone-platform":"x11","ozonePlatform":"x11","sandbox":[false,false]},"cwd":"/home/lucas/Dev/Projects/pikone-api","secondInstance":true}
+info: CLI handler matched:
+info: v
+debug: Setting language to
+debug: Setting language to
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 315x56
+debug: Resizing to 146x35
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x35
+debug: Resizing to 146x32
+info: Host key fingerprint:
+info:  ecdsa-sha2-nistp256  SHA256:yY+56T1h9IrFWd4ArrmY0fBQXLx46Tg/F012cqL4izo 
+info: Host key verified
+info: Using saved password
+debug: Opening shell
+debug: Shell open
+debug: Closing shell
+info: Destroying
+debug: Closing shell
+info: Destroying
+info: Destroying
+info: v
+debug: Setting language to
+info: CLI arguments received: {"argv":{"$0":"/opt/Tabby/tabby","_":[],"open":true,"sandbox":false},"cwd":"/home/lucas","secondInstance":false}
+info: CLI handler matched:
+debug: Resizing to 146x35

@@ -1,0 +1,51 @@
+2026/01/21-09:04:05.474 2c1b Reusing MANIFEST /home/lucas/.config/tabby/Local Storage/leveldb/MANIFEST-000001
+2026/01/21-09:04:05.484 2c1b Recovering log #204
+2026/01/21-09:04:05.485 2c1b Reusing old log /home/lucas/.config/tabby/Local Storage/leveldb/000204.log 
+2026/01/21-09:06:13.326 2c1d Level-0 table #209: started
+2026/01/21-09:06:13.338 2c1d Level-0 table #209: 15611 bytes OK
+2026/01/21-09:06:13.340 2c1d Delete type=0 #204
+2026/01/21-09:44:43.312 2c1d Level-0 table #211: started
+2026/01/21-09:44:43.324 2c1d Level-0 table #211: 20252 bytes OK
+2026/01/21-09:44:43.326 2c1d Delete type=0 #208
+2026/01/21-09:48:43.361 2c1d Level-0 table #213: started
+2026/01/21-09:48:43.364 2c1d Level-0 table #213: 34266 bytes OK
+2026/01/21-09:48:43.366 2c1d Delete type=0 #210
+2026/01/21-09:52:43.355 2c1d Level-0 table #215: started
+2026/01/21-09:52:43.368 2c1d Level-0 table #215: 57040 bytes OK
+2026/01/21-09:52:43.370 2c1d Delete type=0 #212
+2026/01/21-09:52:43.370 2c1d Compacting 4@0 + 1@1 files
+2026/01/21-09:52:43.373 2c1d Generated table #216@0: 5 keys, 57354 bytes
+2026/01/21-09:52:43.373 2c1d Compacted 4@0 + 1@1 files => 57354 bytes
+2026/01/21-09:52:43.375 2c1d compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/01/21-09:52:43.375 2c1d Delete type=2 #211
+2026/01/21-09:52:43.375 2c1d Delete type=2 #206
+2026/01/21-09:52:43.375 2c1d Delete type=2 #209
+2026/01/21-09:52:43.375 2c1d Delete type=2 #215
+2026/01/21-09:52:43.375 2c1d Delete type=2 #213
+2026/01/21-09:56:43.311 2c1d Level-0 table #218: started
+2026/01/21-09:56:43.324 2c1d Level-0 table #218: 57146 bytes OK
+2026/01/21-09:56:43.326 2c1d Delete type=0 #214
+2026/01/21-13:47:43.335 2c1d Level-0 table #220: started
+2026/01/21-13:47:43.339 2c1d Level-0 table #220: 39716 bytes OK
+2026/01/21-13:47:43.340 2c1d Delete type=0 #217
+2026/01/21-13:48:13.372 2c1d Level-0 table #222: started
+2026/01/21-13:48:13.375 2c1d Level-0 table #222: 28014 bytes OK
+2026/01/21-13:48:13.377 2c1d Delete type=0 #219
+2026/01/21-13:49:13.348 2c1d Level-0 table #224: started
+2026/01/21-13:49:13.350 2c1d Level-0 table #224: 29093 bytes OK
+2026/01/21-13:49:13.352 2c1d Delete type=0 #221
+2026/01/21-13:49:13.353 2c1d Compacting 4@0 + 1@1 files
+2026/01/21-13:49:13.356 2c1d Generated table #225@0: 5 keys, 29408 bytes
+2026/01/21-13:49:13.356 2c1d Compacted 4@0 + 1@1 files => 29408 bytes
+2026/01/21-13:49:13.357 2c1d compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/01/21-13:49:13.358 2c1d Delete type=2 #216
+2026/01/21-13:49:13.358 2c1d Delete type=2 #220
+2026/01/21-13:49:13.358 2c1d Delete type=2 #218
+2026/01/21-13:49:13.358 2c1d Delete type=2 #222
+2026/01/21-13:49:13.358 2c1d Delete type=2 #224
+2026/01/21-13:50:13.374 2c1d Level-0 table #227: started
+2026/01/21-13:50:13.377 2c1d Level-0 table #227: 29300 bytes OK
+2026/01/21-13:50:13.379 2c1d Delete type=0 #223
+2026/01/21-13:50:43.310 2c1d Level-0 table #229: started
+2026/01/21-13:50:43.312 2c1d Level-0 table #229: 29355 bytes OK
+2026/01/21-13:50:43.313 2c1d Delete type=0 #226
